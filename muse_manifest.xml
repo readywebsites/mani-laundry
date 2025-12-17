@@ -1,0 +1,141 @@
+<manifest alg="2" build="2015.0.2.310" opt="false" iceEnabled="true" iceMarkupVersion="2" exportTarget="other" domain="www.com" resolutions="1x" timestamp="1440872661613">
+  <folder name="css">
+    <file name="site_global.css" crc="206135255"/>
+    <file name="master_a-master.css" crc="47821830" ref="sample-article-page:index:services:about:prices:news:faq:contact"/>
+    <file name="sample-article-page.css" crc="59595461" ref="sample-article-page"/>
+    <file name="iefonts_sample-article-page.css" crc="4149674859" ref="sample-article-page"/>
+    <file name="index.css" crc="4098226998" ref="index"/>
+    <file name="iefonts_index.css" crc="66474563" ref="index"/>
+    <file name="services.css" crc="4207291552" ref="services"/>
+    <file name="iefonts_services.css" crc="4063217854" ref="services"/>
+    <file name="about.css" crc="121511418" ref="about"/>
+    <file name="iefonts_about.css" crc="3838529744" ref="about"/>
+    <file name="prices.css" crc="362817509" ref="prices"/>
+    <file name="iefonts_prices.css" crc="229831709" ref="prices"/>
+    <file name="news.css" crc="468198119" ref="news"/>
+    <file name="iefonts_news.css" crc="4100214904" ref="news"/>
+    <file name="faq.css" crc="81960295" ref="faq"/>
+    <file name="iefonts_faq.css" crc="428964619" ref="faq"/>
+    <file name="contact.css" crc="3809616703" ref="contact"/>
+    <file name="iefonts_contact.css" crc="4292018379" ref="contact"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="196614522" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page:index:about:services:faq:prices:news:contact:sample-article-page"/>
+    <file name="museutils.js" crc="275725342" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page:index:about:services:faq:prices:news:contact:sample-article-page"/>
+    <file name="pie.js" crc="3827607177" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page:index:about:services:faq:prices:news:contact:sample-article-page"/>
+    <file name="jquery.watch.js" crc="3999102769" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page:index:about:services:faq:prices:news:contact:sample-article-page"/>
+    <file name="jquery.musemenu.js" crc="4042164668" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page:index:about:services:faq:prices:news:contact:sample-article-page"/>
+    <file name="webpro.js" crc="3883484123" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:tablet>faq:tablet>contact:index:about:faq:contact"/>
+    <file name="musewpslideshow.js" crc="360574455" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:index:about:faq"/>
+    <file name="jquery.museoverlay.js" crc="342093292" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:index:about:faq"/>
+    <file name="touchswipe.js" crc="4218319045" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:index:about:faq"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="185257658" ref="phone>index:phone>services:phone>news:phone>sample-news-page:tablet>index:tablet>services:tablet>prices:tablet>news:tablet>sample-news-page:index:about:services:prices:news:sample-article-page"/>
+    <file name="html5shiv.js" crc="4241844378" ref="phone>index:phone>about:phone>services:phone>faq:phone>prices:phone>news:phone>contact:phone>sample-news-page:tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page:index:about:services:faq:prices:news:contact:sample-article-page"/>
+    <file name="musewpdisclosure.js" crc="404074387" ref="phone>faq:tablet>faq:faq"/>
+    <file name="form_check.php" crc="3932029206" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form_throttle.php" crc="314685628" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form_process.php" crc="401030677" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form-u22031.php" crc="215321939" ref="phone>contact"/>
+    <file name="museredirect.js" crc="3899419633" ref="tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page:index:about:services:faq:prices:news:contact"/>
+    <file name="jquery.scrolleffects.js" crc="206645848" ref="tablet>index:tablet>about:tablet>services:tablet>faq:tablet>prices:tablet>news:tablet>contact:tablet>sample-news-page"/>
+    <file name="form-u21078.php" crc="311256929" ref="tablet>contact"/>
+    <file name="form-u19457.php" crc="133052680" ref="contact"/>
+  </folder>
+  <folder name="images">
+    <file name="menu 2.png" crc="3846094579" ref="phone>index"/>
+    <file name="close 2.png" crc="3913603134" ref="phone>index"/>
+    <file name="670 x 444.jpg" crc="69130616" ref="phone>index:tablet>index:index"/>
+    <file name="400 x 400-u21548-fr.jpg" crc="3815085075" ref="phone>index:phone>services:phone>news:tablet>index:tablet>services:tablet>news:index:services:news"/>
+    <file name="400 x 400-u21548-r-fr.png" crc="3984979839" ref="phone>index:phone>services:phone>news:tablet>index:tablet>services:tablet>news:index:services:news"/>
+    <file name="1920 x 700-u21562-fr.png" crc="3870788603" ref="phone>index:tablet>index:index:about"/>
+    <file name="400 x 400-u21580-fr.jpg" crc="95516680" ref="phone>index:phone>sample-news-page:tablet>index:tablet>sample-news-page:index:sample-article-page"/>
+    <file name="400 x 400-u21705-fr.jpg" crc="197663580" ref="phone>index:tablet>index:index:about"/>
+    <file name="01.png" crc="4251404199" ref="phone>faq:tablet>faq:faq"/>
+    <file name="04.png" crc="4003677791" ref="phone>faq:tablet>faq:faq"/>
+    <file name="u22043-17.png" crc="11101361" ref="phone>contact"/>
+    <file name="u22043-17-r.png" crc="383884338" ref="phone>contact"/>
+    <file name="u22043-17-m.png" crc="383884338" ref="phone>contact"/>
+    <file name="u22043-17-fs.png" crc="11101361" ref="phone>contact"/>
+    <file name="800 x 500-u22074-fr.jpg" crc="481535284" ref="phone>sample-news-page"/>
+    <file name="400 x 400.jpg" crc="231276763" ref="tablet>prices:faq:prices"/>
+    <file name="400 x 400-u24167-r-fr.png" crc="4273599139" ref="tablet>prices:prices"/>
+    <file name="u21097-17.png" crc="11101361" ref="tablet>contact"/>
+    <file name="u21097-17-r.png" crc="383884338" ref="tablet>contact"/>
+    <file name="u21097-17-m.png" crc="383884338" ref="tablet>contact"/>
+    <file name="u21097-17-fs.png" crc="11101361" ref="tablet>contact"/>
+    <file name="800 x 500.jpg" crc="4101006270" ref="tablet>sample-news-page:sample-article-page"/>
+    <file name="335 x 428-u16511-fr.png" crc="231616383" ref="index:about"/>
+    <file name="blank.gif" crc="4208392903" ref="faq"/>
+    <file name="loading.gif" crc="3815509949" ref="faq"/>
+    <file name="u19459-17.png" crc="11101361" ref="contact"/>
+    <file name="u19459-17-r.png" crc="383884338" ref="contact"/>
+    <file name="u19459-17-m.png" crc="383884338" ref="contact"/>
+    <file name="u19459-17-fs.png" crc="11101361" ref="contact"/>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="master_a-master.css" crc="4056517864" ref="tablet>services:tablet>about:tablet>index:tablet>sample-news-page:tablet>contact:tablet>prices:tablet>news:tablet>faq"/>
+      <file name="services.css" crc="378984599" ref="tablet>services"/>
+      <file name="iefonts_services.css" crc="3768477947" ref="tablet>services"/>
+      <file name="about.css" crc="4075180779" ref="tablet>about"/>
+      <file name="iefonts_about.css" crc="4222586881" ref="tablet>about"/>
+      <file name="index.css" crc="3794117664" ref="tablet>index"/>
+      <file name="iefonts_index.css" crc="4128734237" ref="tablet>index"/>
+      <file name="sample-news-page.css" crc="4008171603" ref="tablet>sample-news-page"/>
+      <file name="iefonts_sample-news-page.css" crc="113825252" ref="tablet>sample-news-page"/>
+      <file name="contact.css" crc="4057070479" ref="tablet>contact"/>
+      <file name="iefonts_contact.css" crc="125933207" ref="tablet>contact"/>
+      <file name="prices.css" crc="202305976" ref="tablet>prices"/>
+      <file name="iefonts_prices.css" crc="4111092685" ref="tablet>prices"/>
+      <file name="news.css" crc="470373394" ref="tablet>news"/>
+      <file name="iefonts_news.css" crc="262100385" ref="tablet>news"/>
+      <file name="faq.css" crc="335390723" ref="tablet>faq"/>
+      <file name="iefonts_faq.css" crc="4175766960" ref="tablet>faq"/>
+    </folder>
+    <file name="index.html" crc="502097970" seo="true" mt="1440872651406" redirect="true"/>
+    <file name="about.html" crc="3974524893" seo="true" mt="1440854013268" redirect="true"/>
+    <file name="services.html" crc="4275928879" seo="true" mt="1440872651421" redirect="true"/>
+    <file name="faq.html" crc="4277333592" seo="true" mt="1440854463153" redirect="true"/>
+    <file name="prices.html" crc="4284763349" seo="true" mt="1440872651408" redirect="true"/>
+    <file name="news.html" crc="3945736845" seo="true" mt="1440872651365" redirect="true"/>
+    <file name="contact.html" crc="385601231" seo="true" mt="1440854013268" redirect="true"/>
+    <file name="sample-news-page.html" crc="315182123" seo="true" mt="1440872651331" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_a-master.css" crc="4026828444" ref="phone>contact:phone>news:phone>index:phone>prices:phone>faq:phone>services:phone>sample-news-page:phone>about"/>
+      <file name="contact.css" crc="123063980" ref="phone>contact"/>
+      <file name="iefonts_contact.css" crc="316062289" ref="phone>contact"/>
+      <file name="news.css" crc="4154432871" ref="phone>news"/>
+      <file name="iefonts_news.css" crc="145163248" ref="phone>news"/>
+      <file name="index.css" crc="4234977690" ref="phone>index"/>
+      <file name="iefonts_index.css" crc="4018259078" ref="phone>index"/>
+      <file name="prices.css" crc="286299836" ref="phone>prices"/>
+      <file name="iefonts_prices.css" crc="504883308" ref="phone>prices"/>
+      <file name="faq.css" crc="474058218" ref="phone>faq"/>
+      <file name="iefonts_faq.css" crc="172035354" ref="phone>faq"/>
+      <file name="services.css" crc="208769619" ref="phone>services"/>
+      <file name="iefonts_services.css" crc="421538882" ref="phone>services"/>
+      <file name="sample-news-page.css" crc="4082206067" ref="phone>sample-news-page"/>
+      <file name="iefonts_sample-news-page.css" crc="4270959562" ref="phone>sample-news-page"/>
+      <file name="about.css" crc="4053888576" ref="phone>about"/>
+      <file name="iefonts_about.css" crc="4111716670" ref="phone>about"/>
+    </folder>
+    <file name="index.html" crc="3791144820" seo="true" mt="1440872651417" redirect="true"/>
+    <file name="about.html" crc="3845851949" seo="true" mt="1440868241056" redirect="true"/>
+    <file name="services.html" crc="56796230" seo="true" mt="1440872651390" redirect="true"/>
+    <file name="faq.html" crc="4273518692" seo="true" mt="1440862403323" redirect="true"/>
+    <file name="prices.html" crc="4171529336" seo="true" mt="1440862462983" redirect="true"/>
+    <file name="news.html" crc="3931805007" seo="true" mt="1440872651400" redirect="true"/>
+    <file name="contact.html" crc="199361513" seo="true" mt="1440863725746" redirect="true"/>
+    <file name="sample-news-page.html" crc="428022754" seo="true" mt="1440872651324" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="410665279" seo="true" mt="1440872651424" redirect="true"/>
+  <file name="about.html" crc="4229099441" seo="true" mt="1440872651410" redirect="true"/>
+  <file name="services.html" crc="270475557" seo="true" mt="1440872651395" redirect="true"/>
+  <file name="faq.html" crc="3855149254" seo="true" mt="1440872027403" redirect="true"/>
+  <file name="prices.html" crc="4052383603" seo="true" mt="1440872651419" redirect="true"/>
+  <file name="news.html" crc="120231626" seo="true" mt="1440872651426" redirect="true"/>
+  <file name="contact.html" crc="4196550974" seo="true" mt="1440788443974" redirect="true"/>
+  <file name="sample-article-page.html" crc="493852576" seo="true" mt="1440872651427" redirect="true"/>
+</manifest>
